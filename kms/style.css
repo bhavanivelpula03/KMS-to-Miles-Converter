@@ -1,0 +1,156 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f5fa;
+    color: #243447;
+}
+
+header {
+    background: #102c54;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.hero {
+    height: 300px;
+    background:
+    linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1400");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.content h2 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.content p {
+    font-size: 18px;
+}
+
+.container {
+    background: white;
+    width: 420px;
+    max-width: 90%;
+    margin: 40px auto;
+    padding: 35px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+}
+
+.container h2 {
+    color: #102c54;
+    margin-bottom: 15px;
+}
+
+.container p {
+    margin-bottom: 18px;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    border: 2px solid #b7cce2;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #2478cf;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 18px;
+    background: #1769aa;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #102c54;
+}
+
+#result {
+    margin-top: 22px;
+    color: #087d55;
+    font-size: 20px;
+}
+
+.formula {
+    margin-top: 20px;
+    color: #777;
+    font-size: 14px;
+}
+
+.info {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 40px;
+    background: white;
+    margin: 30px;
+    border-radius: 12px;
+}
+
+.info img {
+    width: 45%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.info h2 {
+    color: #102c54;
+    margin-bottom: 15px;
+}
+
+.info p {
+    line-height: 1.7;
+}
+
+footer {
+    background: #102c54;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    .info {
+        flex-direction: column;
+        margin: 15px;
+    }
+
+    .info img {
+        width: 100%;
+    }
+
+    .content h2 {
+        font-size: 28px;
+    }
+}
